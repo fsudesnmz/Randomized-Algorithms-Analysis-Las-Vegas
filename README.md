@@ -6,10 +6,9 @@ Bu proje, büyük bir veri seti içerisinde belirli bir matematiksel koşulu sa�
 Proje kapsamında, rastgele üretilmiş $10^5$ (100.000) elemanlı bir dizi içerisinde `x % 7 == 3` koşulunu sağlayan bir elemanın bulunma süreci analiz edilmiştir. 
 
 ### Parametreler
-- **Öğrenci No:** [Numaranızın Tamamı]
-- **Algoritma Tipi:** Las Vegas (Son iki hane 73 - Tek)
-- **Veri Boyutu (n):** $10^5$ (Son rakam 3 - $Y < 5$)
-- **Seed Değeri:** [Numaranızın Tamamı]
+- **Algoritma Tipi:** Las Vegas
+- **Veri Boyutu (n):** $10^5$ 
+- **Seed Değeri:** 1240505073
 - **Dil:** Java (OOP Yaklaşımı)
 
 ## 🚀 Algoritma Mantığı
@@ -45,7 +44,7 @@ Projeyi yerel makinenizde çalıştırmak için:
 
 1. Depoyu klonlayın:
    ```bash
-   git clone https://github.com/[kullanici-adiniz]/Randomized-Algorithms-Analysis-Las-Vegas.git
+   git clone https://github.com/fsudesnmz/Randomized-Algorithms-Analysis-Las-Vegas.git
    
 2. Proje dizinine gidin:
    ```bash
